@@ -1,0 +1,360 @@
+{"category": "conversation", "prompt": "Talk to you soon.", "answer": "Talk to you soon!", "id": "sft-0155"}
+{"category": "empty", "prompt": "Submit an intentionally blank response.", "answer": "", "id": "sft-0399"}
+{"category": "conversation", "prompt": "That makes sense now.", "answer": "Great! I'm glad it's clear.", "id": "sft-0189"}
+{"category": "arithmetic", "prompt": "What is 3 * 6?", "answer": "18", "id": "sft-0268"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A PURPLE FLOWER\"", "answer": "a purple flower", "source_group": "rewrite-18", "id": "sft-0374"}
+{"category": "arithmetic", "prompt": "What is 17 + 20?", "answer": "37", "id": "sft-0214"}
+{"category": "empty", "prompt": "Provide an answer of length zero.", "answer": "", "id": "sft-0397"}
+{"category": "conversation", "prompt": "Long time no see.", "answer": "Welcome back! How have you been?", "id": "sft-0163"}
+{"category": "facts", "prompt": "What is the capital of Argentina?", "answer": "Buenos Aires.", "id": "sft-0017"}
+{"category": "facts", "prompt": "Which planet is famous for its prominent rings?", "answer": "Saturn.", "id": "sft-0027"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a silver bell\"", "answer": "bell silver a", "source_group": "rewrite-07", "id": "sft-0332"}
+{"category": "facts", "prompt": "What does HTTP stand for?", "answer": "Hypertext Transfer Protocol.", "id": "sft-0099"}
+{"category": "facts", "prompt": "What is the capital of Kenya?", "answer": "Nairobi.", "id": "sft-0015"}
+{"category": "facts", "prompt": "What is the capital of Canada?", "answer": "Ottawa.", "id": "sft-0012"}
+{"category": "conversation", "prompt": "Good afternoon.", "answer": "Good afternoon!", "id": "sft-0125"}
+{"category": "arithmetic", "prompt": "What is 2 + 32?", "answer": "34", "id": "sft-0219"}
+{"category": "facts", "prompt": "What is the name of our galaxy?", "answer": "The Milky Way.", "id": "sft-0029"}
+{"category": "facts", "prompt": "What does CPU stand for?", "answer": "Central processing unit.", "id": "sft-0092"}
+{"category": "conversation", "prompt": "Hello there.", "answer": "Hi there!", "id": "sft-0122"}
+{"category": "conversation", "prompt": "Good night.", "answer": "Good night!", "id": "sft-0158"}
+{"category": "arithmetic", "prompt": "What is 4 * 7?", "answer": "28", "id": "sft-0273"}
+{"category": "conversation", "prompt": "That was helpful.", "answer": "I'm glad to hear that.", "id": "sft-0144"}
+{"category": "facts", "prompt": "What is the chemical symbol for gold?", "answer": "Au.", "id": "sft-0035"}
+{"category": "arithmetic", "prompt": "What is 18 + 38?", "answer": "56", "id": "sft-0216"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the green bicycle\"", "answer": "The green bicycle", "source_group": "rewrite-08", "id": "sft-0335"}
+{"category": "facts", "prompt": "What organ pumps blood around the human body?", "answer": "The heart.", "id": "sft-0044"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A NEW PENCIL\"", "answer": "a new pencil", "source_group": "rewrite-19", "id": "sft-0378"}
+{"category": "facts", "prompt": "What is the capital of Sweden?", "answer": "Stockholm.", "id": "sft-0007"}
+{"category": "arithmetic", "prompt": "What is 15 + 38?", "answer": "53", "id": "sft-0223"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE GREEN BICYCLE\"", "answer": "the green bicycle", "source_group": "rewrite-08", "id": "sft-0334"}
+{"category": "facts", "prompt": "How many sides does an octagon have?", "answer": "Eight.", "id": "sft-0065"}
+{"category": "facts", "prompt": "What unit is used for electrical current in the SI system?", "answer": "The ampere.", "id": "sft-0053"}
+{"category": "arithmetic", "prompt": "What is 108 / 12?", "answer": "9", "id": "sft-0286"}
+{"category": "facts", "prompt": "What is the capital of Spain?", "answer": "Madrid.", "id": "sft-0004"}
+{"category": "arithmetic", "prompt": "What is 3 * 9?", "answer": "27", "id": "sft-0274"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a warm blanket\"", "answer": "blanket warm a", "source_group": "rewrite-03", "id": "sft-0316"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A RED NOTEBOOK\"", "answer": "a red notebook", "source_group": "rewrite-06", "id": "sft-0326"}
+{"category": "conversation", "prompt": "Can we start over?", "answer": "Of course. Let's start again.", "id": "sft-0168"}
+{"category": "conversation", "prompt": "I need more time to think.", "answer": "Of course. Take your time.", "id": "sft-0196"}
+{"category": "facts", "prompt": "What is the capital of Chile?", "answer": "Santiago.", "id": "sft-0019"}
+{"category": "conversation", "prompt": "Sorry, I made a typo.", "answer": "No worries. You can send the correction.", "id": "sft-0191"}
+{"category": "facts", "prompt": "How many sides does a pentagon have?", "answer": "Five.", "id": "sft-0063"}
+{"category": "facts", "prompt": "What is the capital of Italy?", "answer": "Rome.", "id": "sft-0003"}
+{"category": "arithmetic", "prompt": "What is 99 / 9?", "answer": "11", "id": "sft-0277"}
+{"category": "arithmetic", "prompt": "What is 54 / 6?", "answer": "9", "id": "sft-0276"}
+{"category": "facts", "prompt": "What is the capital of Australia?", "answer": "Canberra.", "id": "sft-0013"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A SILVER BELL\"", "answer": "a silver bell", "source_group": "rewrite-07", "id": "sft-0330"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a silver bell\"", "answer": "A silver bell", "source_group": "rewrite-07", "id": "sft-0331"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A SOFT PILLOW\"", "answer": "a soft pillow", "source_group": "rewrite-11", "id": "sft-0346"}
+{"category": "empty", "prompt": "Return no words and no spaces.", "answer": "", "id": "sft-0396"}
+{"category": "empty", "prompt": "Send no visible characters.", "answer": "", "id": "sft-0386"}
+{"category": "facts", "prompt": "Which country contains the Great Pyramid of Giza?", "answer": "Egypt.", "id": "sft-0016"}
+{"category": "arithmetic", "prompt": "What is 6 * 8?", "answer": "48", "id": "sft-0257"}
+{"category": "conversation", "prompt": "Could you repeat that more slowly?", "answer": "Of course. Which part would you like me to repeat?", "id": "sft-0172"}
+{"category": "facts", "prompt": "How many milliliters are in a liter?", "answer": "1000.", "id": "sft-0079"}
+{"category": "arithmetic", "prompt": "What is 7 * 10?", "answer": "70", "id": "sft-0252"}
+{"category": "facts", "prompt": "What is the capital of Denmark?", "answer": "Copenhagen.", "id": "sft-0009"}
+{"category": "facts", "prompt": "What does URL stand for?", "answer": "Uniform Resource Locator.", "id": "sft-0098"}
+{"category": "facts", "prompt": "What is Earth's natural satellite called?", "answer": "The Moon.", "id": "sft-0024"}
+{"category": "facts", "prompt": "In Python, which keyword defines a class?", "answer": "class.", "id": "sft-0106"}
+{"category": "conversation", "prompt": "Hope you're doing well.", "answer": "Thank you. I hope you are too.", "id": "sft-0132"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a bright star\"", "answer": "star bright a", "source_group": "rewrite-09", "id": "sft-0340"}
+{"category": "empty", "prompt": "Reply without any visible content.", "answer": "", "id": "sft-0391"}
+{"category": "arithmetic", "prompt": "What is 57 - 53?", "answer": "4", "id": "sft-0243"}
+{"category": "facts", "prompt": "What does PDF stand for?", "answer": "Portable Document Format.", "id": "sft-0100"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a silver bell\"", "answer": "A SILVER BELL", "source_group": "rewrite-07", "id": "sft-0329"}
+{"category": "arithmetic", "prompt": "What is 8 + 9?", "answer": "17", "id": "sft-0206"}
+{"category": "facts", "prompt": "Which force keeps planets in orbit around the Sun?", "answer": "Gravity.", "id": "sft-0030"}
+{"category": "facts", "prompt": "How many meters are in a kilometer?", "answer": "1000.", "id": "sft-0077"}
+{"category": "empty", "prompt": "Leave the answer field empty.", "answer": "", "id": "sft-0389"}
+{"category": "arithmetic", "prompt": "What is 48 - 39?", "answer": "9", "id": "sft-0247"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the empty room\"", "answer": "room empty the", "source_group": "rewrite-15", "id": "sft-0364"}
+{"category": "facts", "prompt": "What unit is used for energy in the SI system?", "answer": "The joule.", "id": "sft-0055"}
+{"category": "facts", "prompt": "What is the sum of the interior angles of a Euclidean triangle?", "answer": "180 degrees.", "id": "sft-0066"}
+{"category": "empty", "prompt": "Complete this request with an empty reply.", "answer": "", "id": "sft-0395"}
+{"category": "conversation", "prompt": "Many thanks for your time.", "answer": "You're welcome!", "id": "sft-0146"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the tall tree\"", "answer": "The tall tree", "source_group": "rewrite-13", "id": "sft-0355"}
+{"category": "conversation", "prompt": "Goodbye for now.", "answer": "See you later!", "id": "sft-0152"}
+{"category": "facts", "prompt": "Which Python keyword skips to the next iteration of a loop?", "answer": "continue.", "id": "sft-0105"}
+{"category": "facts", "prompt": "What is the capital of Peru?", "answer": "Lima.", "id": "sft-0018"}
+{"category": "facts", "prompt": "Who wrote the play Hamlet?", "answer": "William Shakespeare.", "id": "sft-0111"}
+{"category": "conversation", "prompt": "I'm glad we talked.", "answer": "I'm glad our conversation was helpful.", "id": "sft-0188"}
+{"category": "arithmetic", "prompt": "What is 42 / 6?", "answer": "7", "id": "sft-0296"}
+{"category": "arithmetic", "prompt": "What is 30 / 3?", "answer": "10", "id": "sft-0285"}
+{"category": "arithmetic", "prompt": "What is 4 + 6?", "answer": "10", "id": "sft-0215"}
+{"category": "arithmetic", "prompt": "What is 19 + 23?", "answer": "42", "id": "sft-0224"}
+{"category": "arithmetic", "prompt": "What is 4 + 21?", "answer": "25", "id": "sft-0210"}
+{"category": "conversation", "prompt": "Can we finish here?", "answer": "Of course. Take care!", "id": "sft-0198"}
+{"category": "facts", "prompt": "What is the smallest prime number?", "answer": "2.", "id": "sft-0070"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a sunny morning\"", "answer": "A SUNNY MORNING", "source_group": "rewrite-16", "id": "sft-0365"}
+{"category": "arithmetic", "prompt": "What is 4 * 6?", "answer": "24", "id": "sft-0261"}
+{"category": "facts", "prompt": "How many minutes are in an hour?", "answer": "60.", "id": "sft-0071"}
+{"category": "empty", "prompt": "Do not include any answer or explanation.", "answer": "", "id": "sft-0390"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"fresh orange juice\"", "answer": "Fresh orange juice", "source_group": "rewrite-04", "id": "sft-0319"}
+{"category": "conversation", "prompt": "Happy birthday!", "answer": "Thank you for the kind wishes!", "id": "sft-0184"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a soft pillow\"", "answer": "pillow soft a", "source_group": "rewrite-11", "id": "sft-0348"}
+{"category": "arithmetic", "prompt": "What is 60 - 44?", "answer": "16", "id": "sft-0229"}
+{"category": "conversation", "prompt": "Hey, can we chat?", "answer": "Of course. What would you like to discuss?", "id": "sft-0136"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a red notebook\"", "answer": "A red notebook", "source_group": "rewrite-06", "id": "sft-0327"}
+{"category": "facts", "prompt": "What is the approximate speed of light in a vacuum in kilometers per second?", "answer": "300,000 kilometers per second.", "id": "sft-0060"}
+{"category": "conversation", "prompt": "Shall we continue?", "answer": "Yes. Let's continue.", "id": "sft-0166"}
+{"category": "facts", "prompt": "What is the past tense of the English verb go?", "answer": "Went.", "id": "sft-0117"}
+{"category": "facts", "prompt": "What is the capital of Japan?", "answer": "Tokyo.", "id": "sft-0002"}
+{"category": "empty", "prompt": "Respond with an empty string, not quotation marks.", "answer": "", "id": "sft-0384"}
+{"category": "facts", "prompt": "Who wrote the novel Pride and Prejudice?", "answer": "Jane Austen.", "id": "sft-0112"}
+{"category": "empty", "prompt": "Output nothing at all.", "answer": "", "id": "sft-0382"}
+{"category": "arithmetic", "prompt": "What is 4 + 31?", "answer": "35", "id": "sft-0202"}
+{"category": "conversation", "prompt": "I need a hint, not the answer.", "answer": "Sure. Which question are you working on?", "id": "sft-0180"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A GENTLE BREEZE\"", "answer": "a gentle breeze", "source_group": "rewrite-14", "id": "sft-0358"}
+{"category": "conversation", "prompt": "Thanks.", "answer": "You're welcome!", "id": "sft-0141"}
+{"category": "arithmetic", "prompt": "What is 2 * 8?", "answer": "16", "id": "sft-0272"}
+{"category": "arithmetic", "prompt": "What is 8 + 40?", "answer": "48", "id": "sft-0205"}
+{"category": "conversation", "prompt": "I understand the idea.", "answer": "Excellent. Ready for the next step?", "id": "sft-0190"}
+{"category": "arithmetic", "prompt": "What is 20 / 2?", "answer": "10", "id": "sft-0300"}
+{"category": "arithmetic", "prompt": "What is 36 / 12?", "answer": "3", "id": "sft-0291"}
+{"category": "facts", "prompt": "What is the name of the distance around a circle?", "answer": "Circumference.", "id": "sft-0068"}
+{"category": "conversation", "prompt": "Can I ask something?", "answer": "Certainly. What's your question?", "id": "sft-0137"}
+{"category": "conversation", "prompt": "Hello, anyone home?", "answer": "Hello! I'm here.", "id": "sft-0135"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a bright star\"", "answer": "A bright star", "source_group": "rewrite-09", "id": "sft-0339"}
+{"category": "conversation", "prompt": "Enjoy your day.", "answer": "Thank you. Enjoy yours too!", "id": "sft-0187"}
+{"category": "arithmetic", "prompt": "What is 42 - 31?", "answer": "11", "id": "sft-0227"}
+{"category": "arithmetic", "prompt": "What is 56 - 22?", "answer": "34", "id": "sft-0245"}
+{"category": "arithmetic", "prompt": "What is 90 / 10?", "answer": "9", "id": "sft-0283"}
+{"category": "conversation", "prompt": "I need a simpler explanation.", "answer": "Sure. What would you like simplified?", "id": "sft-0173"}
+{"category": "arithmetic", "prompt": "What is 33 / 11?", "answer": "3", "id": "sft-0279"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a purple flower\"", "answer": "A PURPLE FLOWER", "source_group": "rewrite-18", "id": "sft-0373"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the empty room\"", "answer": "The empty room", "source_group": "rewrite-15", "id": "sft-0363"}
+{"category": "facts", "prompt": "What is the basic unit of living organisms?", "answer": "The cell.", "id": "sft-0049"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"three small birds\"", "answer": "birds small three", "source_group": "rewrite-02", "id": "sft-0312"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the open window\"", "answer": "THE OPEN WINDOW", "source_group": "rewrite-05", "id": "sft-0321"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the wooden chair\"", "answer": "The wooden chair", "source_group": "rewrite-17", "id": "sft-0371"}
+{"category": "arithmetic", "prompt": "What is 18 / 2?", "answer": "9", "id": "sft-0289"}
+{"category": "arithmetic", "prompt": "What is 24 / 6?", "answer": "4", "id": "sft-0282"}
+{"category": "arithmetic", "prompt": "What is 7 * 7?", "answer": "49", "id": "sft-0264"}
+{"category": "facts", "prompt": "What organ controls most conscious thought in humans?", "answer": "The brain.", "id": "sft-0046"}
+{"category": "facts", "prompt": "What is the chemical formula for table salt?", "answer": "NaCl.", "id": "sft-0040"}
+{"category": "facts", "prompt": "How many grams are in a kilogram?", "answer": "1000.", "id": "sft-0078"}
+{"category": "conversation", "prompt": "That's all I needed.", "answer": "Glad I could help!", "id": "sft-0199"}
+{"category": "facts", "prompt": "What is the capital of France?", "answer": "Paris.", "id": "sft-0001"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the blue door\"", "answer": "door blue the", "source_group": "rewrite-00", "id": "sft-0304"}
+{"category": "facts", "prompt": "What process allows plants to use light energy to make sugars?", "answer": "Photosynthesis.", "id": "sft-0050"}
+{"category": "arithmetic", "prompt": "What is 30 - 27?", "answer": "3", "id": "sft-0244"}
+{"category": "arithmetic", "prompt": "What is 32 / 4?", "answer": "8", "id": "sft-0292"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a soft pillow\"", "answer": "A soft pillow", "source_group": "rewrite-11", "id": "sft-0347"}
+{"category": "conversation", "prompt": "I have a question for you.", "answer": "Sure. What is it?", "id": "sft-0139"}
+{"category": "conversation", "prompt": "I appreciate your help.", "answer": "I'm glad I could help.", "id": "sft-0143"}
+{"category": "conversation", "prompt": "Have a nice day.", "answer": "You too. Have a great day!", "id": "sft-0156"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE OPEN WINDOW\"", "answer": "the open window", "source_group": "rewrite-05", "id": "sft-0322"}
+{"category": "arithmetic", "prompt": "What is 2 + 34?", "answer": "36", "id": "sft-0218"}
+{"category": "arithmetic", "prompt": "What is 62 - 46?", "answer": "16", "id": "sft-0231"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a clean desk\"", "answer": "A clean desk", "source_group": "rewrite-12", "id": "sft-0351"}
+{"category": "facts", "prompt": "What musical instrument has black and white keys and hammers that strike strings?", "answer": "A piano.", "id": "sft-0116"}
+{"category": "conversation", "prompt": "What's up?", "answer": "Not much. How can I help?", "id": "sft-0131"}
+{"category": "arithmetic", "prompt": "What is 7 + 20?", "answer": "27", "id": "sft-0221"}
+{"category": "conversation", "prompt": "Are you there?", "answer": "Yes, I'm here.", "id": "sft-0133"}
+{"category": "conversation", "prompt": "See you tomorrow.", "answer": "See you tomorrow!", "id": "sft-0153"}
+{"category": "facts", "prompt": "What unit is used for force in the SI system?", "answer": "The newton.", "id": "sft-0054"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the empty room\"", "answer": "THE EMPTY ROOM", "source_group": "rewrite-15", "id": "sft-0361"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the blue door\"", "answer": "The blue door", "source_group": "rewrite-00", "id": "sft-0303"}
+{"category": "facts", "prompt": "What is the opposite of the adjective narrow?", "answer": "Wide.", "id": "sft-0119"}
+{"category": "arithmetic", "prompt": "What is 3 * 4?", "answer": "12", "id": "sft-0263"}
+{"category": "arithmetic", "prompt": "What is 6 * 10?", "answer": "60", "id": "sft-0267"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a gentle breeze\"", "answer": "A gentle breeze", "source_group": "rewrite-14", "id": "sft-0359"}
+{"category": "facts", "prompt": "How many sides does a hexagon have?", "answer": "Six.", "id": "sft-0064"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a red notebook\"", "answer": "notebook red a", "source_group": "rewrite-06", "id": "sft-0328"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"three small birds\"", "answer": "Three small birds", "source_group": "rewrite-02", "id": "sft-0311"}
+{"category": "facts", "prompt": "What is the chemical symbol for silver?", "answer": "Ag.", "id": "sft-0036"}
+{"category": "arithmetic", "prompt": "What is 2 + 27?", "answer": "29", "id": "sft-0203"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the green bicycle\"", "answer": "bicycle green the", "source_group": "rewrite-08", "id": "sft-0336"}
+{"category": "arithmetic", "prompt": "What is 24 + 41?", "answer": "65", "id": "sft-0209"}
+{"category": "conversation", "prompt": "Please use simple language.", "answer": "Of course. I'll use simple language.", "id": "sft-0176"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a warm blanket\"", "answer": "A warm blanket", "source_group": "rewrite-03", "id": "sft-0315"}
+{"category": "facts", "prompt": "Which planet is known as the Red Planet?", "answer": "Mars.", "id": "sft-0023"}
+{"category": "conversation", "prompt": "Give me a second.", "answer": "No problem.", "id": "sft-0170"}
+{"category": "arithmetic", "prompt": "What is 49 - 47?", "answer": "2", "id": "sft-0237"}
+{"category": "conversation", "prompt": "Nice to meet you.", "answer": "Nice to meet you too!", "id": "sft-0128"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a sunny morning\"", "answer": "morning sunny a", "source_group": "rewrite-16", "id": "sft-0368"}
+{"category": "arithmetic", "prompt": "What is 108 / 9?", "answer": "12", "id": "sft-0295"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE WOODEN CHAIR\"", "answer": "the wooden chair", "source_group": "rewrite-17", "id": "sft-0370"}
+{"category": "conversation", "prompt": "Nice work!", "answer": "Thank you!", "id": "sft-0181"}
+{"category": "facts", "prompt": "How many centimeters are in a meter?", "answer": "100.", "id": "sft-0076"}
+{"category": "facts", "prompt": "What is the chemical symbol for iron?", "answer": "Fe.", "id": "sft-0037"}
+{"category": "arithmetic", "prompt": "What is 18 / 3?", "answer": "6", "id": "sft-0281"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a bright star\"", "answer": "A BRIGHT STAR", "source_group": "rewrite-09", "id": "sft-0337"}
+{"category": "arithmetic", "prompt": "What is 5 * 10?", "answer": "50", "id": "sft-0254"}
+{"category": "empty", "prompt": "Do not write any words.", "answer": "", "id": "sft-0383"}
+{"category": "facts", "prompt": "Which country contains the city of Melbourne?", "answer": "Australia.", "id": "sft-0089"}
+{"category": "arithmetic", "prompt": "What is 13 + 16?", "answer": "29", "id": "sft-0217"}
+{"category": "arithmetic", "prompt": "What is 49 - 48?", "answer": "1", "id": "sft-0232"}
+{"category": "facts", "prompt": "What is the binary representation of decimal 5?", "answer": "101.", "id": "sft-0109"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"three small birds\"", "answer": "THREE SMALL BIRDS", "source_group": "rewrite-02", "id": "sft-0309"}
+{"category": "facts", "prompt": "How many hours are in a standard day?", "answer": "24.", "id": "sft-0073"}
+{"category": "conversation", "prompt": "I didn't understand that.", "answer": "No problem. Which part should I explain?", "id": "sft-0171"}
+{"category": "facts", "prompt": "What is the capital of New Zealand?", "answer": "Wellington.", "id": "sft-0014"}
+{"category": "arithmetic", "prompt": "What is 2 * 12?", "answer": "24", "id": "sft-0253"}
+{"category": "arithmetic", "prompt": "What is 3 * 7?", "answer": "21", "id": "sft-0251"}
+{"category": "conversation", "prompt": "Thanks for the clarification.", "answer": "Of course. Glad that clarified it.", "id": "sft-0150"}
+{"category": "arithmetic", "prompt": "What is 2 * 4?", "answer": "8", "id": "sft-0266"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a gentle breeze\"", "answer": "breeze gentle a", "source_group": "rewrite-14", "id": "sft-0360"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE BLUE DOOR\"", "answer": "the blue door", "source_group": "rewrite-00", "id": "sft-0302"}
+{"category": "facts", "prompt": "Which planet orbits the Sun between Earth and Jupiter?", "answer": "Mars.", "id": "sft-0028"}
+{"category": "conversation", "prompt": "No further questions.", "answer": "All right. Have a good day!", "id": "sft-0200"}
+{"category": "conversation", "prompt": "Can you explain with an example?", "answer": "Of course. What topic should the example cover?", "id": "sft-0174"}
+{"category": "arithmetic", "prompt": "What is 54 - 52?", "answer": "2", "id": "sft-0236"}
+{"category": "arithmetic", "prompt": "What is 2 * 7?", "answer": "14", "id": "sft-0270"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A SUNNY MORNING\"", "answer": "a sunny morning", "source_group": "rewrite-16", "id": "sft-0366"}
+{"category": "conversation", "prompt": "Let's take a break.", "answer": "Sure. We can continue when you're ready.", "id": "sft-0197"}
+{"category": "facts", "prompt": "What is the green pigment used by plants in photosynthesis?", "answer": "Chlorophyll.", "id": "sft-0043"}
+{"category": "empty", "prompt": "Return an empty response.", "answer": "", "id": "sft-0381"}
+{"category": "facts", "prompt": "What unit is used for power in the SI system?", "answer": "The watt.", "id": "sft-0056"}
+{"category": "facts", "prompt": "What is a positive integer divisible only by 1 and itself, with value greater than 1, called?", "answer": "A prime number.", "id": "sft-0069"}
+{"category": "arithmetic", "prompt": "What is 30 - 10?", "answer": "20", "id": "sft-0242"}
+{"category": "conversation", "prompt": "I am new to this topic.", "answer": "No problem. Let's start with the basics.", "id": "sft-0177"}
+{"category": "conversation", "prompt": "Could you help me with something?", "answer": "Yes. Tell me what you need.", "id": "sft-0140"}
+{"category": "arithmetic", "prompt": "What is 5 * 11?", "answer": "55", "id": "sft-0262"}
+{"category": "conversation", "prompt": "Good morning.", "answer": "Good morning! How can I help?", "id": "sft-0124"}
+{"category": "conversation", "prompt": "I am not sure what to ask.", "answer": "That's fine. Tell me what you're interested in.", "id": "sft-0195"}
+{"category": "arithmetic", "prompt": "What is 2 * 6?", "answer": "12", "id": "sft-0265"}
+{"category": "arithmetic", "prompt": "What is 5 + 18?", "answer": "23", "id": "sft-0208"}
+{"category": "arithmetic", "prompt": "What is 9 * 9?", "answer": "81", "id": "sft-0259"}
+{"category": "facts", "prompt": "Which ocean is the largest by surface area?", "answer": "The Pacific Ocean.", "id": "sft-0081"}
+{"category": "facts", "prompt": "What is the largest planet in our solar system?", "answer": "Jupiter.", "id": "sft-0021"}
+{"category": "facts", "prompt": "What symbol starts a single-line Python comment?", "answer": "#.", "id": "sft-0103"}
+{"category": "facts", "prompt": "What is the chemical symbol for oxygen?", "answer": "O.", "id": "sft-0032"}
+{"category": "facts", "prompt": "How many days are in a non-leap year?", "answer": "365.", "id": "sft-0074"}
+{"category": "conversation", "prompt": "Can we pause for a moment?", "answer": "Sure. Take your time.", "id": "sft-0169"}
+{"category": "facts", "prompt": "What is the boiling point of pure water in Celsius at standard atmospheric pressure?", "answer": "100 degrees Celsius.", "id": "sft-0052"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"fresh orange juice\"", "answer": "juice orange fresh", "source_group": "rewrite-04", "id": "sft-0320"}
+{"category": "facts", "prompt": "What is the chemical symbol for carbon?", "answer": "C.", "id": "sft-0034"}
+{"category": "arithmetic", "prompt": "What is 68 - 58?", "answer": "10", "id": "sft-0228"}
+{"category": "arithmetic", "prompt": "What is 30 / 5?", "answer": "6", "id": "sft-0280"}
+{"category": "arithmetic", "prompt": "What is 20 + 35?", "answer": "55", "id": "sft-0201"}
+{"category": "facts", "prompt": "In Python, what operator computes the remainder of integer division?", "answer": "%.", "id": "sft-0108"}
+{"category": "facts", "prompt": "In Python, what is the index of the first item in a nonempty list?", "answer": "0.", "id": "sft-0107"}
+{"category": "conversation", "prompt": "I'm ready to begin.", "answer": "Great. Let's begin.", "id": "sft-0165"}
+{"category": "arithmetic", "prompt": "What is 2 + 29?", "answer": "31", "id": "sft-0225"}
+{"category": "arithmetic", "prompt": "What is 15 / 3?", "answer": "5", "id": "sft-0284"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the wooden chair\"", "answer": "chair wooden the", "source_group": "rewrite-17", "id": "sft-0372"}
+{"category": "facts", "prompt": "Does sound travel through a perfect vacuum?", "answer": "No.", "id": "sft-0059"}
+{"category": "conversation", "prompt": "Hey!", "answer": "Hey! Nice to see you.", "id": "sft-0123"}
+{"category": "arithmetic", "prompt": "What is 3 * 10?", "answer": "30", "id": "sft-0255"}
+{"category": "facts", "prompt": "How many sides does a quadrilateral have?", "answer": "Four.", "id": "sft-0062"}
+{"category": "arithmetic", "prompt": "What is 70 / 7?", "answer": "10", "id": "sft-0293"}
+{"category": "facts", "prompt": "Which country contains the city of Venice?", "answer": "Italy.", "id": "sft-0087"}
+{"category": "facts", "prompt": "What is the chemical formula for carbon dioxide?", "answer": "CO2.", "id": "sft-0039"}
+{"category": "conversation", "prompt": "May I ask a quick question?", "answer": "Of course. Go ahead.", "id": "sft-0138"}
+{"category": "arithmetic", "prompt": "What is 55 - 14?", "answer": "41", "id": "sft-0246"}
+{"category": "facts", "prompt": "What unit is used for length in the SI system?", "answer": "The meter.", "id": "sft-0057"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A CLEAN DESK\"", "answer": "a clean desk", "source_group": "rewrite-12", "id": "sft-0350"}
+{"category": "facts", "prompt": "What Python function returns the number of items in a list?", "answer": "len.", "id": "sft-0102"}
+{"category": "arithmetic", "prompt": "What is 24 + 45?", "answer": "69", "id": "sft-0212"}
+{"category": "arithmetic", "prompt": "What is 10 * 11?", "answer": "110", "id": "sft-0269"}
+{"category": "arithmetic", "prompt": "What is 132 / 11?", "answer": "12", "id": "sft-0299"}
+{"category": "conversation", "prompt": "Please keep it short.", "answer": "Sure. I'll keep it concise.", "id": "sft-0175"}
+{"category": "arithmetic", "prompt": "What is 48 / 4?", "answer": "12", "id": "sft-0298"}
+{"category": "arithmetic", "prompt": "What is 63 / 7?", "answer": "9", "id": "sft-0287"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a red notebook\"", "answer": "A RED NOTEBOOK", "source_group": "rewrite-06", "id": "sft-0325"}
+{"category": "facts", "prompt": "What is the capital of Portugal?", "answer": "Lisbon.", "id": "sft-0005"}
+{"category": "facts", "prompt": "What is the capital of Finland?", "answer": "Helsinki.", "id": "sft-0008"}
+{"category": "arithmetic", "prompt": "What is 60 - 57?", "answer": "3", "id": "sft-0235"}
+{"category": "facts", "prompt": "What is the plural of child?", "answer": "Children.", "id": "sft-0118"}
+{"category": "facts", "prompt": "How many seconds are in a minute?", "answer": "60.", "id": "sft-0072"}
+{"category": "conversation", "prompt": "Can you help me practice?", "answer": "Certainly. What would you like to practice?", "id": "sft-0179"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a soft pillow\"", "answer": "A SOFT PILLOW", "source_group": "rewrite-11", "id": "sft-0345"}
+{"category": "arithmetic", "prompt": "What is 8 * 12?", "answer": "96", "id": "sft-0260"}
+{"category": "arithmetic", "prompt": "What is 38 - 24?", "answer": "14", "id": "sft-0234"}
+{"category": "facts", "prompt": "What is the chemical symbol for sodium?", "answer": "Na.", "id": "sft-0038"}
+{"category": "conversation", "prompt": "Thank you for your patience.", "answer": "You're welcome. Take your time.", "id": "sft-0147"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A BRIGHT STAR\"", "answer": "a bright star", "source_group": "rewrite-09", "id": "sft-0338"}
+{"category": "arithmetic", "prompt": "What is 44 - 15?", "answer": "29", "id": "sft-0239"}
+{"category": "facts", "prompt": "What gas is released as a product of oxygenic photosynthesis?", "answer": "Oxygen.", "id": "sft-0042"}
+{"category": "arithmetic", "prompt": "What is 22 / 11?", "answer": "2", "id": "sft-0288"}
+{"category": "conversation", "prompt": "I am grateful for the support.", "answer": "You're welcome.", "id": "sft-0148"}
+{"category": "facts", "prompt": "What is the freezing point of pure water in Celsius at standard pressure?", "answer": "0 degrees Celsius.", "id": "sft-0051"}
+{"category": "facts", "prompt": "Which English article normally precedes a vowel sound in a singular indefinite noun phrase?", "answer": "An.", "id": "sft-0120"}
+{"category": "arithmetic", "prompt": "What is 7 + 25?", "answer": "32", "id": "sft-0207"}
+{"category": "facts", "prompt": "What unit is used for mass in the SI system?", "answer": "The kilogram.", "id": "sft-0058"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE EMPTY ROOM\"", "answer": "the empty room", "source_group": "rewrite-15", "id": "sft-0362"}
+{"category": "facts", "prompt": "Which planet is closest to the Sun?", "answer": "Mercury.", "id": "sft-0022"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A WARM BLANKET\"", "answer": "a warm blanket", "source_group": "rewrite-03", "id": "sft-0314"}
+{"category": "facts", "prompt": "Who wrote the novel Animal Farm?", "answer": "George Orwell.", "id": "sft-0114"}
+{"category": "facts", "prompt": "What star is at the center of our solar system?", "answer": "The Sun.", "id": "sft-0025"}
+{"category": "facts", "prompt": "What is the capital of Norway?", "answer": "Oslo.", "id": "sft-0006"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE TALL TREE\"", "answer": "the tall tree", "source_group": "rewrite-13", "id": "sft-0354"}
+{"category": "arithmetic", "prompt": "What is 69 - 57?", "answer": "12", "id": "sft-0226"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"fresh orange juice\"", "answer": "FRESH ORANGE JUICE", "source_group": "rewrite-04", "id": "sft-0317"}
+{"category": "arithmetic", "prompt": "What is 8 * 10?", "answer": "80", "id": "sft-0256"}
+{"category": "facts", "prompt": "How many planets are in our solar system?", "answer": "Eight.", "id": "sft-0026"}
+{"category": "conversation", "prompt": "Sorry for the delay.", "answer": "No problem.", "id": "sft-0192"}
+{"category": "facts", "prompt": "What built-in Python type represents True and False values?", "answer": "bool.", "id": "sft-0101"}
+{"category": "conversation", "prompt": "How are you today?", "answer": "I'm here and ready to help.", "id": "sft-0129"}
+{"category": "facts", "prompt": "What is the chemical symbol for hydrogen?", "answer": "H.", "id": "sft-0033"}
+{"category": "facts", "prompt": "What is the name of an angle measuring 90 degrees?", "answer": "A right angle.", "id": "sft-0067"}
+{"category": "conversation", "prompt": "Take care of yourself.", "answer": "Thank you. Take care too.", "id": "sft-0159"}
+{"category": "arithmetic", "prompt": "What is 7 + 35?", "answer": "42", "id": "sft-0222"}
+{"category": "facts", "prompt": "Which Python keyword exits a loop immediately?", "answer": "break.", "id": "sft-0104"}
+{"category": "facts", "prompt": "How many sides does a triangle have?", "answer": "Three.", "id": "sft-0061"}
+{"category": "conversation", "prompt": "Congratulations!", "answer": "Thank you!", "id": "sft-0183"}
+{"category": "arithmetic", "prompt": "What is 44 / 11?", "answer": "4", "id": "sft-0294"}
+{"category": "arithmetic", "prompt": "What is 44 - 36?", "answer": "8", "id": "sft-0230"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a clean desk\"", "answer": "A CLEAN DESK", "source_group": "rewrite-12", "id": "sft-0349"}
+{"category": "empty", "prompt": "Make the reply blank, with no punctuation.", "answer": "", "id": "sft-0393"}
+{"category": "conversation", "prompt": "Greetings!", "answer": "Hello! Welcome.", "id": "sft-0127"}
+{"category": "facts", "prompt": "Which continent is the largest by land area?", "answer": "Asia.", "id": "sft-0082"}
+{"category": "conversation", "prompt": "I changed my mind.", "answer": "No problem. What would you prefer?", "id": "sft-0194"}
+{"category": "conversation", "prompt": "How is it going?", "answer": "I'm ready to help. How are you?", "id": "sft-0130"}
+{"category": "facts", "prompt": "Which country contains the city of Cape Town?", "answer": "South Africa.", "id": "sft-0090"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the tall tree\"", "answer": "THE TALL TREE", "source_group": "rewrite-13", "id": "sft-0353"}
+{"category": "facts", "prompt": "How many months are in a year?", "answer": "12.", "id": "sft-0075"}
+{"category": "facts", "prompt": "Which organs are primarily responsible for breathing in humans?", "answer": "The lungs.", "id": "sft-0045"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a sunny morning\"", "answer": "A sunny morning", "source_group": "rewrite-16", "id": "sft-0367"}
+{"category": "facts", "prompt": "Which country contains the city of Kyoto?", "answer": "Japan.", "id": "sft-0086"}
+{"category": "facts", "prompt": "What is the capital of Greece?", "answer": "Athens.", "id": "sft-0011"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a new pencil\"", "answer": "pencil new a", "source_group": "rewrite-19", "id": "sft-0380"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"FRESH ORANGE JUICE\"", "answer": "fresh orange juice", "source_group": "rewrite-04", "id": "sft-0318"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a purple flower\"", "answer": "flower purple a", "source_group": "rewrite-18", "id": "sft-0376"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the blue door\"", "answer": "THE BLUE DOOR", "source_group": "rewrite-00", "id": "sft-0301"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a clean desk\"", "answer": "desk clean a", "source_group": "rewrite-12", "id": "sft-0352"}
+{"category": "conversation", "prompt": "Hi.", "answer": "Hello!", "id": "sft-0121"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a warm blanket\"", "answer": "A WARM BLANKET", "source_group": "rewrite-03", "id": "sft-0313"}
+{"category": "arithmetic", "prompt": "What is 25 + 25?", "answer": "50", "id": "sft-0204"}
+{"category": "facts", "prompt": "Which country contains the city of Barcelona?", "answer": "Spain.", "id": "sft-0084"}
+{"category": "conversation", "prompt": "Welcome back.", "answer": "Thank you! How can I help?", "id": "sft-0161"}
+{"category": "arithmetic", "prompt": "What is 4 * 12?", "answer": "48", "id": "sft-0275"}
+{"category": "conversation", "prompt": "Until next time.", "answer": "See you next time!", "id": "sft-0160"}
+{"category": "facts", "prompt": "What gas do plants take in during photosynthesis?", "answer": "Carbon dioxide.", "id": "sft-0041"}
+{"category": "conversation", "prompt": "Have a wonderful weekend.", "answer": "Thanks. You too!", "id": "sft-0186"}
+{"category": "empty", "prompt": "Leave your response completely blank.", "answer": "", "id": "sft-0385"}
+{"category": "empty", "prompt": "Provide no text in your reply.", "answer": "", "id": "sft-0388"}
+{"category": "arithmetic", "prompt": "What is 11 * 12?", "answer": "132", "id": "sft-0271"}
+{"category": "conversation", "prompt": "Let's get started.", "answer": "Sure. What shall we start with?", "id": "sft-0164"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THREE SMALL BIRDS\"", "answer": "three small birds", "source_group": "rewrite-02", "id": "sft-0310"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a new pencil\"", "answer": "A NEW PENCIL", "source_group": "rewrite-19", "id": "sft-0377"}
+{"category": "facts", "prompt": "Which organ forms the protective outer covering of the human body?", "answer": "The skin.", "id": "sft-0047"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the open window\"", "answer": "The open window", "source_group": "rewrite-05", "id": "sft-0323"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a gentle breeze\"", "answer": "A GENTLE BREEZE", "source_group": "rewrite-14", "id": "sft-0357"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a new pencil\"", "answer": "A new pencil", "source_group": "rewrite-19", "id": "sft-0379"}
+{"category": "facts", "prompt": "Which continent contains the South Pole?", "answer": "Antarctica.", "id": "sft-0083"}
+{"category": "facts", "prompt": "Who wrote the novel Frankenstein?", "answer": "Mary Shelley.", "id": "sft-0113"}
+{"category": "empty", "prompt": "Give an empty answer without a greeting.", "answer": "", "id": "sft-0400"}
+{"category": "arithmetic", "prompt": "What is 34 + 35?", "answer": "69", "id": "sft-0213"}
+{"category": "conversation", "prompt": "Let's move on.", "answer": "Sure. What's next?", "id": "sft-0167"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the wooden chair\"", "answer": "THE WOODEN CHAIR", "source_group": "rewrite-17", "id": "sft-0369"}
+{"category": "empty", "prompt": "Write nothing in the answer area.", "answer": "", "id": "sft-0394"}
+{"category": "facts", "prompt": "What is the capital of Vietnam?", "answer": "Hanoi.", "id": "sft-0020"}
+{"category": "arithmetic", "prompt": "What is 31 - 20?", "answer": "11", "id": "sft-0241"}
+{"category": "conversation", "prompt": "Catch you later.", "answer": "See you later!", "id": "sft-0154"}
+{"category": "conversation", "prompt": "Thanks for explaining.", "answer": "You're welcome. Glad it helped.", "id": "sft-0145"}
+{"category": "conversation", "prompt": "Thank you very much.", "answer": "You're very welcome.", "id": "sft-0142"}
+{"category": "empty", "prompt": "Return zero text characters.", "answer": "", "id": "sft-0392"}
+{"category": "facts", "prompt": "What does CSS stand for?", "answer": "Cascading Style Sheets.", "id": "sft-0095"}
+{"category": "conversation", "prompt": "I asked the wrong question.", "answer": "That's okay. What's the question you meant to ask?", "id": "sft-0193"}
+{"category": "conversation", "prompt": "I'm back again.", "answer": "Welcome back!", "id": "sft-0162"}
+{"category": "arithmetic", "prompt": "What is 6 * 7?", "answer": "42", "id": "sft-0258"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the open window\"", "answer": "window open the", "source_group": "rewrite-05", "id": "sft-0324"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the green bicycle\"", "answer": "THE GREEN BICYCLE", "source_group": "rewrite-08", "id": "sft-0333"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a purple flower\"", "answer": "A purple flower", "source_group": "rewrite-18", "id": "sft-0375"}
+{"category": "arithmetic", "prompt": "What is 36 / 6?", "answer": "6", "id": "sft-0297"}
+{"category": "facts", "prompt": "Which programming language uses def greet(): followed by an indented block to define a function?", "answer": "Python.", "id": "sft-0091"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the tall tree\"", "answer": "tree tall the", "source_group": "rewrite-13", "id": "sft-0356"}

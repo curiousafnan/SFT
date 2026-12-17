@@ -1,0 +1,40 @@
+{"category": "rewriting", "prompt": "Convert to lowercase: \"A QUIET GARDEN\"", "answer": "a quiet garden", "source_group": "rewrite-01", "id": "sft-0306"}
+{"category": "arithmetic", "prompt": "What is 24 / 4?", "answer": "6", "id": "sft-0278"}
+{"category": "empty", "prompt": "Respond with neither text nor symbols.", "answer": "", "id": "sft-0398"}
+{"category": "arithmetic", "prompt": "What is 4 + 12?", "answer": "16", "id": "sft-0220"}
+{"category": "facts", "prompt": "What does RAM stand for?", "answer": "Random access memory.", "id": "sft-0093"}
+{"category": "facts", "prompt": "How many bits are in one byte?", "answer": "8.", "id": "sft-0110"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"a quiet garden\"", "answer": "A QUIET GARDEN", "source_group": "rewrite-01", "id": "sft-0305"}
+{"category": "arithmetic", "prompt": "What is 22 - 4?", "answer": "18", "id": "sft-0248"}
+{"category": "rewriting", "prompt": "Convert to uppercase: \"the old bridge\"", "answer": "THE OLD BRIDGE", "source_group": "rewrite-10", "id": "sft-0341"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"a quiet garden\"", "answer": "garden quiet a", "source_group": "rewrite-01", "id": "sft-0308"}
+{"category": "conversation", "prompt": "Bye.", "answer": "Goodbye!", "id": "sft-0151"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"the old bridge\"", "answer": "The old bridge", "source_group": "rewrite-10", "id": "sft-0343"}
+{"category": "arithmetic", "prompt": "What is 54 - 37?", "answer": "17", "id": "sft-0240"}
+{"category": "conversation", "prompt": "Happy New Year!", "answer": "Happy New Year to you too!", "id": "sft-0185"}
+{"category": "empty", "prompt": "Produce a response containing zero characters.", "answer": "", "id": "sft-0387"}
+{"category": "facts", "prompt": "Which country contains the city of Montreal?", "answer": "Canada.", "id": "sft-0088"}
+{"category": "rewriting", "prompt": "Convert to lowercase: \"THE OLD BRIDGE\"", "answer": "the old bridge", "source_group": "rewrite-10", "id": "sft-0342"}
+{"category": "facts", "prompt": "Which country contains the city of Munich?", "answer": "Germany.", "id": "sft-0085"}
+{"category": "conversation", "prompt": "Good evening.", "answer": "Good evening!", "id": "sft-0126"}
+{"category": "facts", "prompt": "What is the capital of Austria?", "answer": "Vienna.", "id": "sft-0010"}
+{"category": "conversation", "prompt": "Thanks a lot!", "answer": "Happy to help!", "id": "sft-0149"}
+{"category": "facts", "prompt": "What does SQL stand for?", "answer": "Structured Query Language.", "id": "sft-0096"}
+{"category": "arithmetic", "prompt": "What is 144 / 12?", "answer": "12", "id": "sft-0290"}
+{"category": "conversation", "prompt": "Can you hear me?", "answer": "I can read your messages.", "id": "sft-0134"}
+{"category": "rewriting", "prompt": "Reverse the word order: \"the old bridge\"", "answer": "bridge old the", "source_group": "rewrite-10", "id": "sft-0344"}
+{"category": "conversation", "prompt": "Have a good evening.", "answer": "Thanks. Have a good evening too.", "id": "sft-0157"}
+{"category": "rewriting", "prompt": "Capitalize the first letter only: \"a quiet garden\"", "answer": "A quiet garden", "source_group": "rewrite-01", "id": "sft-0307"}
+{"category": "arithmetic", "prompt": "What is 12 - 8?", "answer": "4", "id": "sft-0233"}
+{"category": "facts", "prompt": "What type of blood cell carries oxygen?", "answer": "Red blood cells.", "id": "sft-0048"}
+{"category": "conversation", "prompt": "I want to learn something new.", "answer": "Great! What would you like to learn?", "id": "sft-0178"}
+{"category": "facts", "prompt": "What does HTML stand for?", "answer": "HyperText Markup Language.", "id": "sft-0094"}
+{"category": "arithmetic", "prompt": "What is 68 - 22?", "answer": "46", "id": "sft-0250"}
+{"category": "arithmetic", "prompt": "What is 63 - 27?", "answer": "36", "id": "sft-0249"}
+{"category": "conversation", "prompt": "Well done.", "answer": "Thank you.", "id": "sft-0182"}
+{"category": "facts", "prompt": "Who painted the Mona Lisa?", "answer": "Leonardo da Vinci.", "id": "sft-0115"}
+{"category": "facts", "prompt": "How many items are in a dozen?", "answer": "12.", "id": "sft-0080"}
+{"category": "arithmetic", "prompt": "What is 38 - 7?", "answer": "31", "id": "sft-0238"}
+{"category": "facts", "prompt": "What does JSON stand for?", "answer": "JavaScript Object Notation.", "id": "sft-0097"}
+{"category": "arithmetic", "prompt": "What is 22 + 24?", "answer": "46", "id": "sft-0211"}
+{"category": "facts", "prompt": "What is the chemical formula for water?", "answer": "H2O.", "id": "sft-0031"}
