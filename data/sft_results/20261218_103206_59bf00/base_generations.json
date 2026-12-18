@@ -1,0 +1,247 @@
+{
+  "stopped": 0,
+  "total": 40,
+  "rate": 0.0,
+  "generations": [
+    {
+      "prompt": "Convert to lowercase: \"A QUIET GARDEN\"",
+      "expected": "a quiet garden",
+      "generated": " Convert to lowercase: \"A QUIET GARDEN\"\nAnswer: Convert to lowercase: \"A QUIET GARDEN\"\nAnswer: Convert to lowercase: \"",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 24 / 4?",
+      "expected": "6",
+      "generated": " The 24 / 4 rule is that you can't have more than one person in a room at once.\nAnswer: You can have more than one person in a room at once.\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "Respond with neither text nor symbols.",
+      "expected": "",
+      "generated": " The answer is: \"No.\"\nAnswer: The answer is: \"No.\"\nAnswer: The answer is: \"No.\"\nAnswer: The answer is: \"No.\"\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 4 + 12?",
+      "expected": "16",
+      "generated": " 4 + 12 is the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of",
+      "stopped": false
+    },
+    {
+      "prompt": "What does RAM stand for?",
+      "expected": "Random access memory.",
+      "generated": " RAM is a type of memory that is used to store information about the system. RAM is a type of memory that is used to store information about the system.\nRAM is a type of memory that",
+      "stopped": false
+    },
+    {
+      "prompt": "How many bits are in one byte?",
+      "expected": "8.",
+      "generated": " The number of bits in a byte is determined by the number of bits in the input.\nThe number of bits in a byte is determined by the number of bits in the input. The number of",
+      "stopped": false
+    },
+    {
+      "prompt": "Convert to uppercase: \"a quiet garden\"",
+      "expected": "A QUIET GARDEN",
+      "generated": " Convert to uppercase: \"a quiet garden\"\nAnswer: Convert to uppercase: \"a quiet garden\"\nAnswer: Convert to uppercase: \"a quiet garden\"\n",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 22 - 4?",
+      "expected": "18",
+      "generated": " The 22nd Amendment guarantees the right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, and against unreasonable searches and seizures in all cases.",
+      "stopped": false
+    },
+    {
+      "prompt": "Convert to uppercase: \"the old bridge\"",
+      "expected": "THE OLD BRIDGE",
+      "generated": " Convert to uppercase: \"the old bridge\"\nAnswer: Convert to uppercase: \"the old bridge\"\nAnswer: Convert to uppercase: \"the old bridge\"\n",
+      "stopped": false
+    },
+    {
+      "prompt": "Reverse the word order: \"a quiet garden\"",
+      "expected": "garden quiet a",
+      "generated": " \"A quiet garden\"\nAnswer: \"A quiet garden\"\nAnswer: \"A quiet garden\"\nAnswer: \"A quiet garden\"\nAnswer: \"A quiet garden\"\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "Bye.",
+      "expected": "Goodbye!",
+      "generated": " Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer: Bye.\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "Capitalize the first letter only: \"the old bridge\"",
+      "expected": "The old bridge",
+      "generated": " Capitalize the first letter only: \"the old bridge\"\nAnswer: Capitalize the first letter only: \"the old bridge\"\nAnswer: Capitalize the first letter only: \"the old",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 54 - 37?",
+      "expected": "17",
+      "generated": " The number of years that a person has been in the military.\nAnswer: The number of years that a person has been in the military.\nAnswer: The number of years that a person has",
+      "stopped": false
+    },
+    {
+      "prompt": "Happy New Year!",
+      "expected": "Happy New Year to you too!",
+      "generated": " I'm so happy to be back in the studio with you guys. I'm so excited to be back with you guys. I'm so excited to be back with you guys. I'm so excited",
+      "stopped": false
+    },
+    {
+      "prompt": "Produce a response containing zero characters.",
+      "expected": "",
+      "generated": " Produce a response containing zero characters.\nAnswer: Produce a response containing zero characters.\nAnswer: Produce a response containing zero characters.\nAnswer: Produce a response containing zero characters",
+      "stopped": false
+    },
+    {
+      "prompt": "Which country contains the city of Montreal?",
+      "expected": "Canada.",
+      "generated": " Canada.\nQuestion: Which country contains the city of Montreal?\nAnswer: Canada.\nQuestion: Which country contains the city of Montreal?\nAnswer: Canada.\nQuestion: Which country contains",
+      "stopped": false
+    },
+    {
+      "prompt": "Convert to lowercase: \"THE OLD BRIDGE\"",
+      "expected": "the old bridge",
+      "generated": " \"THE OLD BRIDGE\"\nAnswer: \"THE OLD BRIDGE\"\nAnswer: \"THE OLD BRIDGE\"\nAnswer: \"THE OLD BRIDGE",
+      "stopped": false
+    },
+    {
+      "prompt": "Which country contains the city of Munich?",
+      "expected": "Germany.",
+      "generated": " Germany.\nSource: http://www.michpol.de/en/index.php?option=com_content&task=view&id=11\nSource: http://www",
+      "stopped": false
+    },
+    {
+      "prompt": "Good evening.",
+      "expected": "Good evening!",
+      "generated": " I am a member of the Board of Directors of the National Association of Broadcasters. I am a member of the Board of Directors of the National Association of Broadcasters. I am a member of the",
+      "stopped": false
+    },
+    {
+      "prompt": "What is the capital of Austria?",
+      "expected": "Vienna.",
+      "generated": " The capital of Austria is the capital of the Republic of Austria.\nThe capital of Austria is the capital of the Republic of Austria.\nThe capital of Austria is the capital of the Republic of Austria",
+      "stopped": false
+    },
+    {
+      "prompt": "Thanks a lot!",
+      "expected": "Happy to help!",
+      "generated": " I'm sorry, but I'm not sure if I can answer your question. I'm sure you can answer it.\nQuestion: I'm sorry, but I'm not sure if I can answer",
+      "stopped": false
+    },
+    {
+      "prompt": "What does SQL stand for?",
+      "expected": "Structured Query Language.",
+      "generated": " SQL stands for \"SQL Server\".\nSQL Server is a database server that is used to store and retrieve data from a database. It is used to store and retrieve data from a database.\nSQL",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 144 / 12?",
+      "expected": "12",
+      "generated": " The number of characters in the first line of the first line of the first line of the first line of the first line of the first line of the first line of the first line of the first line",
+      "stopped": false
+    },
+    {
+      "prompt": "Can you hear me?",
+      "expected": "I can read your messages.",
+      "generated": " No, I can't.\nAnswer: I can hear you.\nAnswer: I can hear you.\nAnswer: I can hear you.\nAnswer: I can hear you.\nAnswer",
+      "stopped": false
+    },
+    {
+      "prompt": "Reverse the word order: \"the old bridge\"",
+      "expected": "bridge old the",
+      "generated": " \"The old bridge\" is a word that is used to describe a bridge that is not in use. It is a bridge that is not in use.\nAnswer: \"The old bridge\" is",
+      "stopped": false
+    },
+    {
+      "prompt": "Have a good evening.",
+      "expected": "Thanks. Have a good evening too.",
+      "generated": " I'm going to be back in a few minutes.\nQuestion: I'm going to be back in a few minutes.\nAnswer: I'm going to be back in a few minutes.\n",
+      "stopped": false
+    },
+    {
+      "prompt": "Capitalize the first letter only: \"a quiet garden\"",
+      "expected": "A quiet garden",
+      "generated": " \"a quiet garden\"\nAnswer: \"a quiet garden\"\nAnswer: \"a quiet garden\"\nAnswer: \"a quiet garden\"\nAnswer: \"a quiet garden\"\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 12 - 8?",
+      "expected": "4",
+      "generated": " The 12 - 8 rule is that the number of characters in a word is equal to the number of letters in the word.\nThe 12 - 8 rule is that the number of characters in a word",
+      "stopped": false
+    },
+    {
+      "prompt": "What type of blood cell carries oxygen?",
+      "expected": "Red blood cells.",
+      "generated": " The oxygen in blood cells is the oxygen that is needed to make the cells work. The oxygen in blood cells is the oxygen that is needed to make the cells work.\nThe oxygen in blood cells",
+      "stopped": false
+    },
+    {
+      "prompt": "I want to learn something new.",
+      "expected": "Great! What would you like to learn?",
+      "generated": " I want to learn something new.\nAnswer: I want to learn something new.\nAnswer: I want to learn something new.\nAnswer: I want to learn something new.\nAnswer:",
+      "stopped": false
+    },
+    {
+      "prompt": "What does HTML stand for?",
+      "expected": "HyperText Markup Language.",
+      "generated": " HTML stands for \"HTML\", which is a set of HTML elements.\nHTML stands for \"HTML\", which is a set of HTML elements. HTML stands for \"HTML\", which is a set of",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 68 - 22?",
+      "expected": "46",
+      "generated": " The number of days in the year is 68.\nAnswer: The number of days in the year is 22.\nAnswer: The number of days in the year is 68.\nAnswer: The",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 63 - 27?",
+      "expected": "36",
+      "generated": " The number of days in the year is 63.\nAnswer: The number of days in the year is 63.\nAnswer: The number of days in the year is 63.\nAnswer: The",
+      "stopped": false
+    },
+    {
+      "prompt": "Well done.",
+      "expected": "Thank you.",
+      "generated": " I'm sorry, but I'm not sure what to do.\nAnswer: I'm sorry, but I'm not sure what to do.\nAnswer: I'm sorry, but I'm not",
+      "stopped": false
+    },
+    {
+      "prompt": "Who painted the Mona Lisa?",
+      "expected": "Leonardo da Vinci.",
+      "generated": " The Mona Lisa was painted by the artist, and the Mona Lisa was painted by the artist.\nThe Mona Lisa was painted by the artist.\nThe Mona Lisa was painted by",
+      "stopped": false
+    },
+    {
+      "prompt": "How many items are in a dozen?",
+      "expected": "12.",
+      "generated": " The number of items in a dozen is a measure of how many items are in a dozen.\nThe number of items in a dozen is a measure of how many items are in a dozen.\n",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 38 - 7?",
+      "expected": "31",
+      "generated": " The number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the number of the",
+      "stopped": false
+    },
+    {
+      "prompt": "What does JSON stand for?",
+      "expected": "JavaScript Object Notation.",
+      "generated": " JSON is a set of data structures that can be used to represent data.\nJSON is a set of data structures that can be used to represent data. JSON is a set of data structures that can",
+      "stopped": false
+    },
+    {
+      "prompt": "What is 22 + 24?",
+      "expected": "46",
+      "generated": " 22 + 24 is the number of days that a person can be in the world.\n23 + 24 is the number of days that a person can be in the world. 24 + 25 is the",
+      "stopped": false
+    },
+    {
+      "prompt": "What is the chemical formula for water?",
+      "expected": "H2O.",
+      "generated": " The chemical formula for water is:\nWater is a chemical compound that is produced by the action of water on the surface of the earth. Water is a chemical compound that is produced by the action of",
+      "stopped": false
+    }
+  ]
+}

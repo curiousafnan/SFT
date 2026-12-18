@@ -1,0 +1,6 @@
+{
+  "ordinary_answer_loss": "Below log(50261) with mean initialization.",
+  "end_loss": "Higher than ordinary answer loss; may exceed log(50261).",
+  "masked_stop_rate": "Suggested prediction: 50% (20/40); edit before running.",
+  "held_out_fact": "Suggested prediction: still incorrect, even if it learns to stop."
+}

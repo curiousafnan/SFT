@@ -1,0 +1,247 @@
+{
+  "stopped": 40,
+  "total": 40,
+  "rate": 100.0,
+  "generations": [
+    {
+      "prompt": "Convert to lowercase: \"A QUIET GARDEN\"",
+      "expected": "a quiet garden",
+      "generated": "\na warm blanket",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 24 / 4?",
+      "expected": "6",
+      "generated": "\n12",
+      "stopped": true
+    },
+    {
+      "prompt": "Respond with neither text nor symbols.",
+      "expected": "",
+      "generated": "",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 4 + 12?",
+      "expected": "16",
+      "generated": "\n24",
+      "stopped": true
+    },
+    {
+      "prompt": "What does RAM stand for?",
+      "expected": "Random access memory.",
+      "generated": "\nRAM.",
+      "stopped": true
+    },
+    {
+      "prompt": "How many bits are in one byte?",
+      "expected": "8.",
+      "generated": "\n1000.",
+      "stopped": true
+    },
+    {
+      "prompt": "Convert to uppercase: \"a quiet garden\"",
+      "expected": "A QUIET GARDEN",
+      "generated": "\nA CLEAN GENTLE",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 22 - 4?",
+      "expected": "18",
+      "generated": "\n12",
+      "stopped": true
+    },
+    {
+      "prompt": "Convert to uppercase: \"the old bridge\"",
+      "expected": "THE OLD BRIDGE",
+      "generated": "\nTHE NEW BRIDGE",
+      "stopped": true
+    },
+    {
+      "prompt": "Reverse the word order: \"a quiet garden\"",
+      "expected": "garden quiet a",
+      "generated": "\nroom a",
+      "stopped": true
+    },
+    {
+      "prompt": "Bye.",
+      "expected": "Goodbye!",
+      "generated": "\nThank you!",
+      "stopped": true
+    },
+    {
+      "prompt": "Capitalize the first letter only: \"the old bridge\"",
+      "expected": "The old bridge",
+      "generated": "\nThe old bridge",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 54 - 37?",
+      "expected": "17",
+      "generated": "\n2",
+      "stopped": true
+    },
+    {
+      "prompt": "Happy New Year!",
+      "expected": "Happy New Year to you too!",
+      "generated": "\nThank you!",
+      "stopped": true
+    },
+    {
+      "prompt": "Produce a response containing zero characters.",
+      "expected": "",
+      "generated": "",
+      "stopped": true
+    },
+    {
+      "prompt": "Which country contains the city of Montreal?",
+      "expected": "Canada.",
+      "generated": "\nCanada.",
+      "stopped": true
+    },
+    {
+      "prompt": "Convert to lowercase: \"THE OLD BRIDGE\"",
+      "expected": "the old bridge",
+      "generated": "\nthe old bicycle",
+      "stopped": true
+    },
+    {
+      "prompt": "Which country contains the city of Munich?",
+      "expected": "Germany.",
+      "generated": "\nGermany.",
+      "stopped": true
+    },
+    {
+      "prompt": "Good evening.",
+      "expected": "Good evening!",
+      "generated": "\nGood afternoon!",
+      "stopped": true
+    },
+    {
+      "prompt": "What is the capital of Austria?",
+      "expected": "Vienna.",
+      "generated": "\nRome.",
+      "stopped": true
+    },
+    {
+      "prompt": "Thanks a lot!",
+      "expected": "Happy to help!",
+      "generated": "\nYou're very welcome!",
+      "stopped": true
+    },
+    {
+      "prompt": "What does SQL stand for?",
+      "expected": "Structured Query Language.",
+      "generated": "\nSyntax.",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 144 / 12?",
+      "expected": "12",
+      "generated": "\n4",
+      "stopped": true
+    },
+    {
+      "prompt": "Can you hear me?",
+      "expected": "I can read your messages.",
+      "generated": "\nNo.",
+      "stopped": true
+    },
+    {
+      "prompt": "Reverse the word order: \"the old bridge\"",
+      "expected": "bridge old the",
+      "generated": "\nbridge the",
+      "stopped": true
+    },
+    {
+      "prompt": "Have a good evening.",
+      "expected": "Thanks. Have a good evening too.",
+      "generated": "\nGood afternoon!",
+      "stopped": true
+    },
+    {
+      "prompt": "Capitalize the first letter only: \"a quiet garden\"",
+      "expected": "A quiet garden",
+      "generated": "\nA quiet garden",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 12 - 8?",
+      "expected": "4",
+      "generated": "\n12",
+      "stopped": true
+    },
+    {
+      "prompt": "What type of blood cell carries oxygen?",
+      "expected": "Red blood cells.",
+      "generated": "\nThe red blood cell.",
+      "stopped": true
+    },
+    {
+      "prompt": "I want to learn something new.",
+      "expected": "Great! What would you like to learn?",
+      "generated": "\nSure. What would you like to learn?",
+      "stopped": true
+    },
+    {
+      "prompt": "What does HTML stand for?",
+      "expected": "HyperText Markup Language.",
+      "generated": "\nHypertext Transfer Protocol.",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 68 - 22?",
+      "expected": "46",
+      "generated": "\n3",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 63 - 27?",
+      "expected": "36",
+      "generated": "\n2",
+      "stopped": true
+    },
+    {
+      "prompt": "Well done.",
+      "expected": "Thank you.",
+      "generated": "\nYou're very welcome.",
+      "stopped": true
+    },
+    {
+      "prompt": "Who painted the Mona Lisa?",
+      "expected": "Leonardo da Vinci.",
+      "generated": "\nLisa.",
+      "stopped": true
+    },
+    {
+      "prompt": "How many items are in a dozen?",
+      "expected": "12.",
+      "generated": "\n1000.",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 38 - 7?",
+      "expected": "31",
+      "generated": "\n9",
+      "stopped": true
+    },
+    {
+      "prompt": "What does JSON stand for?",
+      "expected": "JavaScript Object Notation.",
+      "generated": "\nJson.",
+      "stopped": true
+    },
+    {
+      "prompt": "What is 22 + 24?",
+      "expected": "46",
+      "generated": "\n42",
+      "stopped": true
+    },
+    {
+      "prompt": "What is the chemical formula for water?",
+      "expected": "H2O.",
+      "generated": "\nNaCl.",
+      "stopped": true
+    }
+  ]
+}
